@@ -1,0 +1,13 @@
+//using terniary operator print no is positive or negative 
+class P{ 
+import java.util.Scanner;
+public static void main(String args[]){
+int n;
+Scanner k=new Scanner(System.in);
+System.out.println("enter no");
+n=k.nextInt();
+String r=n>0? "positive no" : n==0? "zero" : "negative no";
+System.out.println(r)
+}
+}
+

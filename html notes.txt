@@ -1,0 +1,3 @@
+display:flex is used to to covert the section content to horizontal
+and in this it contain one property called as justify-content;int that we have 5 option space between,space around,space evenly,end,start,center
+ 

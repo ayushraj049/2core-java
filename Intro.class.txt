@@ -1,0 +1,9 @@
+//write a java program to store student name and section into v
+class Intro{
+public static void main(String arhs[]){
+string name="Ayush Mishra";
+char s='s';
+System.out.println("name="+name);
+System.out.println("section"+s);
+}
+}
